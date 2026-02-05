@@ -1,0 +1,175 @@
+.body{
+    margin: 0;
+    padding: 0;
+}
+
+
+*{
+    margin: 0;
+    
+}
+body{
+    background-color: #111;
+}
+.navbar {
+    margin-left: 0px;
+    margin-right: 0px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 15px 0;
+  background: #383838;
+  color: white;
+  position: relative;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+}
+
+.nav-links a:hover {
+  color: #00c6ff;
+}
+
+.btn {
+  padding: 8px 18px;
+  background: #00c6ff;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.btn{
+     box-shadow: 1px 2px 10px #00c6ff;
+
+}
+
+
+/* Hide checkbox */
+#menu-toggle {
+  display: none;
+}
+
+/* Hamburger icon */
+.menu-icon {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+    margin-right: 12px;
+  }
+  
+
+  .nav-links {
+   margin-top: 20px;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background: #111;
+    flex-direction: column;
+    align-items: center;
+    display: none;
+    padding: 20px 0;
+  }
+
+  /* Checkbox hack */
+  #menu-toggle:checked ~ .nav-links {
+    display: flex;
+  }
+
+  .btn {
+    display: none;
+  }
+}
+
+ /*  */
+.potflio{
+    margin-top: 50px;
+    color: wheat;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100%;
+}
+.image{
+    width: 40%;
+}
+.image1{
+    width: 40vw;
+    border-radius: 500px;
+}
+.name{
+    
+    margin-left:30px ;
+    margin-bottom: 18px;
+}
+.name1{
+    font-size: 5vw;
+    margin: 0;
+}
+.name2{
+margin: 12px;
+font-size: 16px;
+}
+.name3{
+    margin: 10px;
+    padding: 20px;
+    padding-left: 30px;
+    padding-right: 30px;
+    background-color: greenyellow;
+    box-shadow: 1px 2px 10px greenyellow;
+
+}
+.social{
+    margin-top: 90px;
+    font-size: 30px;
+}
+.name3:hover{
+    box-shadow: 1px 2px 17px greenyellow;
+
+
+}
+.media{
+    padding:1px;
+
+}
+.media,a{
+    margin-left: 22px;
+    padding: 12px;
+}
+/* media query */
+@media (max-width:600px){
+   .potflio{
+        flex-direction: column;
+    }
+   
+}
+@media (min-width:900px){
+  .image1{
+    width: 30vw;
+    margin-right: 50px;
+
+  }
+    }
+.section2{
+    color: white;
+}
